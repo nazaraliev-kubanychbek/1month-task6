@@ -1,0 +1,116 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body{
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    background: #f3f4f6;
+    font-family: Arial, sans-serif;
+    color: #111827;
+}
+
+.block_1{
+    width: 220px;
+    height: 50px;
+    position: relative;
+    background: linear-gradient(90deg, #d1d5db, #9ca3af);
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 10px 20px rgba(15, 23, 42, 0.12);
+}
+
+.block_1::before{
+    animation: ARDENT_1 4.3s infinite;
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 0;
+    height: 100%;
+    background: rgba(255,255,255,0.7);
+}
+
+@keyframes ARDENT_1{
+    0%{
+        width: 0;
+    }
+    50%{
+        width: 100%;
+    }
+    100%{
+       width: 0;
+    }
+}
+
+.block_2{
+    display: flex;
+    gap: 12px;
+    align-items: center;
+}
+
+.block_2 span {
+    display: block;
+    width: 16px;
+    height: 16px;
+    border-radius: 50%;
+    background-color: #6b7280;
+    animation: ARDENT_2 1.5s ease infinite;
+}
+
+.block_2 span:first-child{
+    animation-delay: 0ms;
+}
+
+.block_2 span:nth-child(2) {
+    animation-delay: 200ms;
+}
+
+.block_2 span:last-child {
+    animation-delay: 400ms;
+}
+
+@keyframes ARDENT_2{
+    0% {
+      transform: translateY(0);
+      background-color: #6b7280;
+      box-shadow: 0 0 6px rgba(107, 114, 128, 0.25);
+    }
+    50% {
+      transform: translateY(-8px);
+      background-color: #9ca3af;
+      box-shadow: 0 0 8px rgba(156, 163, 175, 0.25);
+    }
+    100% {
+      transform: translateY(0);
+      background-color: #4b5563;
+      box-shadow: 0 0 6px rgba(75, 85, 99, 0.25);
+    }
+}
+
+.block_3{
+    width: 70px;
+    height: 70px;
+    border-right: 10px solid #4b5563;
+    border-bottom: 10px solid #9ca3af;
+    border-left: 10px solid #d1d5db;
+    border-top: 10px solid transparent;
+    border-radius: 50%;
+    animation: ARDENT_3 1s linear infinite;
+    box-shadow: 0 0 15px rgba(15, 23, 42, 0.12);
+}
+
+@keyframes ARDENT_3{
+    0% {
+      transform: rotate(0deg);
+    }
+    100% {
+      transform: rotate(360deg);
+    }
+}
